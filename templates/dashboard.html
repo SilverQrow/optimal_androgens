@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bio-System Dashboard</title>
+    <style>
+        body { font-family: sans-serif; background-color: #121212; color: #e0e0e0; text-align: center; padding: 50px; }
+        .card { background-color: #1e1e1e; padding: 20px; margin: 20px auto; width: 300px; border: 1px solid #333; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.3); }
+        h1 { color: #00ff88; }
+        .status { color: #00ff88; font-weight: bold; }
+        .data-point { font-size: 24px; color: #fff; }
+    </style>
+</head>
+<body>
+    <h1>SYSTEM STATUS: ONLINE</h1>
+    
+    <div class="card">
+        <h3>Zinc Target</h3>
+        <div class="data-point">{{ target }} mg</div>
+    </div>
+
+    <div class="card">
+        <h3>Hypertrophy Combo Found</h3>
+        <p>Indices: <span class="status">{{ indices }}</span></p>
+        <p>{{ message }}</p>
+    </div>
+
+    <div class="card">
+        <h3>Sleep Score</h3>
+        <div class="data-point">{{ sleep_score }} Hours</div>
+    </div>
+</body>
+</html>
